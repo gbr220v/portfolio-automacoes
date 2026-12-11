@@ -12,7 +12,7 @@
 
 ## About me
 
-**Gabriel Branquinho Rodrigues**
+**Gabriel Branquinho Rodrigues** · E-commerce and Automation Analyst
 
 I work where e-commerce operations meet technology. I sit down with the team to find what is repetitive or
 error-prone and turn it into bots that run on their own: marketplace integration, pricing, stock, customer service and

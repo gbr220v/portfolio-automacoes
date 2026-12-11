@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-**Gabriel Branquinho Rodrigues**
+**Gabriel Branquinho Rodrigues** · Analista de E-commerce e Automação
 
 Trabalho na ponta entre a operação de e-commerce e a tecnologia. Levanto com a equipe o que é repetitivo ou propenso
 a erro e transformo isso em robôs que rodam sozinhos: integração com marketplaces, preço, estoque, atendimento e
