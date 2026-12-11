@@ -16,6 +16,8 @@ I work where e-commerce operations meet technology. I sit down with the team to 
 error-prone and turn it into bots that run on their own: marketplace integration, pricing, stock, customer service and
 reports. This repository brings together what I built in 2026 for an operation with 24 stores across 8 marketplaces.
 
+[LinkedIn](https://www.linkedin.com/in/gabriel-branquinho2020/) · [gabriel.rodrigues2114@gmail.com](mailto:gabriel.rodrigues2114@gmail.com)
+
 ## By the numbers
 
 | | |

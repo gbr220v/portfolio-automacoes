@@ -16,6 +16,8 @@ Trabalho na ponta entre a operação de e-commerce e a tecnologia. Levanto com a
 a erro e transformo isso em robôs que rodam sozinhos: integração com marketplaces, preço, estoque, atendimento e
 relatórios. Este repositório reúne o que construí em 2026 numa operação com 24 lojas em 8 marketplaces.
 
+[LinkedIn](https://www.linkedin.com/in/gabriel-branquinho2020/) · [gabriel.rodrigues2114@gmail.com](mailto:gabriel.rodrigues2114@gmail.com)
+
 ## Em números
 
 | | |
