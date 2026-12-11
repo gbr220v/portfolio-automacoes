@@ -1,0 +1,10 @@
+[Unit]
+Description=Robo de devolucoes e fechamento quinzenal de trocas, todo dia 10h
+
+[Timer]
+OnCalendar=*-*-* 10:00:00 America/Sao_Paulo
+Persistent=true
+Unit=devolucoes.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,113 @@
+/* Catálogo atacado (Loja A) — réplica leve do Google Sites (mesmas medidas e cores; aqui com as cores da marca trocadas por neutras) */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: "Open Sans", sans-serif; font-size: 16px; color: #212121; background: #fff; }
+img { display: block; max-width: 100%; height: auto; }
+svg { width: 24px; height: 24px; fill: currentColor; }
+a { color: inherit; }
+button { font: inherit; }
+
+/* ---------- barra do topo (celular e tablet) ---------- */
+.topo { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 30; display: flex; align-items: center; padding: 0 4px 0 0; background: #fff; border-bottom: 1px solid #ccc; transition: background .2s, border-color .2s; }
+.topo.transp { background: transparent; border-bottom-color: transparent; }
+.ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; color: rgba(0, 0, 0, .54); cursor: pointer; }
+.ico:hover { background: rgba(0, 0, 0, .06); }
+.abre-menu { margin-left: -6px; color: #5f6b7a; }
+.logo { display: block; height: 56px; padding: 8px 4px 8px 12px; margin-left: -6px; }
+.logo img { height: 40px; width: auto; }
+.abre-busca { margin-left: auto; }
+.sem-capa main { padding-top: 56px; }
+
+/* ---------- menu (gaveta no celular, lateral fixa no PC) ---------- */
+.menu { position: fixed; top: 0; bottom: 0; left: 0; z-index: 40; width: 250px; overflow-y: auto; background: #fff; padding: 56px 0 24px; transform: translateX(-100%); visibility: hidden; transition: transform .25s ease, visibility .25s; }
+.menu-aberto .menu { transform: none; visibility: visible; }
+.veu { position: fixed; inset: 0; z-index: 35; background: rgba(0, 0, 0, .6); opacity: 0; pointer-events: none; transition: opacity .25s; }
+.menu-aberto .veu { opacity: 1; pointer-events: auto; }
+.menu-aberto { overflow: hidden; }
+.fecha-menu { position: absolute; top: 8px; left: 8px; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 2px; background: #eef0f3; color: #5f6b7a; cursor: pointer; }
+.menu-titulo { display: none; }
+.menu ul { list-style: none; margin: 0; padding: 0 13px 0 32px; }
+.menu a { display: block; padding: 8px 0 8px 4px; font-size: 16px; line-height: 25.28px; color: #6a6a6a; text-decoration: none; }
+.menu a:hover, .menu a[aria-current] { color: #212121; }
+
+@media (min-width: 1280px) {
+  .menu { transform: none; visibility: visible; padding-top: 62px; border-right: 1px solid rgba(0, 0, 0, .15); }
+  .fecha-menu, .veu, .abre-menu, .logo { display: none; }
+  .menu-titulo { display: block; margin: 72px 19px 30px; padding-bottom: 26px; border-bottom: 1px solid #5f6b7a; font: 500 26.6667px/32px Roboto, sans-serif; letter-spacing: 1px; color: #5f6b7a; text-align: center; }
+  .topo, .topo.transp { position: absolute; left: 250px; background: transparent; border: 0; pointer-events: none; }
+  .topo .ico { pointer-events: auto; }
+  main, .sem-capa main { margin-left: 250px; padding-top: 0; }
+}
+
+/* ---------- seções e colunas (grade de 12 do Google Sites) ---------- */
+section { scroll-margin-top: 56px; }
+.linha { display: flex; max-width: 1280px; margin: 0 auto; padding: 0 max(40px, 4.3%); }
+.col { flex: 0 0 calc(var(--s) * 100% / 12); min-width: 0; padding: 0 12.5px var(--pb, 24px); }
+.comp { margin-top: var(--mt, 24px); width: var(--w, 100%); margin-left: auto; margin-right: auto; }
+
+@media (min-width: 768px) { .so-cel { display: none; } }
+@media (max-width: 767px) {
+  .so-pc { display: none; }
+  .linha { flex-direction: column; max-width: 544px; padding: 0 5px; }
+  .col { flex: none; width: var(--cwm, 100%); margin: 0 auto; padding: 0 15px var(--pbm, 24px); }
+  .col.vazia { display: none; }
+  .comp { margin-top: var(--mtm, 24px); width: var(--wm, 100%); }
+}
+
+/* capa de tela cheia */
+.capa { position: relative; height: 100vh; height: 100svh; overflow: hidden; }
+.capa-img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.desce { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); width: 56px; height: 56px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: rgba(0, 0, 0, .45); cursor: pointer; }
+.desce svg { width: 44px; height: 44px; }
+
+/* imagem */
+.img img { width: 100%; height: auto; }
+
+/* botão */
+/* igual ao Google: altura fixa de 36px e texto numa linha só, cortado com "…" se não couber */
+.btn { display: flex; align-items: center; justify-content: center; height: 36px; padding: 0 1px; border-radius: 4px; overflow: hidden; font: 400 16px/22px "Open Sans", sans-serif; text-align: center; text-decoration: none; transition: filter .15s; }
+.btn span { min-width: 0; padding: 0 12px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+@media (max-width: 767px) { .btn span { padding: 0 6px; } }
+.btn:hover { filter: brightness(1.08); }
+.btn:active { filter: brightness(.92); }
+
+/* divisor, espaço, embed, texto */
+hr { height: 1px; margin: 0; border: 0; background: rgba(0, 0, 0, .15); }
+.esp { height: var(--h); }
+.embed { display: block; width: 100%; height: var(--h); border: 0; }
+@media (max-width: 767px) { .esp { height: var(--hm); } .embed { height: var(--hm); } }
+.txt { overflow-wrap: break-word; padding: var(--tpad, 0); }
+@media (max-width: 767px) {
+  .txt [style*="--fsm"] { font-size: var(--fsm) !important; }
+  .txt [style*="--lhm"] { line-height: var(--lhm) !important; }
+}
+.txt p, .txt h1, .txt h2, .txt h3, .txt h4 { margin: 0; }
+.txt a { color: inherit; }
+
+/* carrossel: arrasta com o dedo, setas no PC, bolinhas embaixo */
+.car { aspect-ratio: var(--ar); display: flex; flex-direction: column; }
+.janela { position: relative; flex: 1; min-height: 0; }
+.trilho { display: flex; height: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.trilho::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; height: 100%; scroll-snap-align: center; scroll-snap-stop: always; }
+.slide img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.pontos { flex: 0 0 45px; display: flex; justify-content: center; align-items: flex-start; gap: 8px; padding-top: 24px; }
+.pontos button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: #c7c7c7; cursor: pointer; }
+.pontos button.on { background: #5f6b7a; }
+.seta { position: absolute; top: 50%; width: 40px; height: 40px; margin-top: -20px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: rgba(32, 33, 36, .65); color: #fff; opacity: 0; transition: opacity .2s; cursor: pointer; }
+.seta.ant { left: 8px; }
+.seta.prox { right: 8px; }
+.car:hover .seta, .seta:focus-visible { opacity: 1; }
+@media (hover: none) { .seta { display: none; } }
+
+/* busca */
+.busca { position: fixed; inset: 0; z-index: 50; overflow-y: auto; background: #fff; }
+.busca[hidden] { display: none; }
+.busca-barra { position: sticky; top: 0; display: flex; align-items: center; gap: 8px; height: 56px; padding: 0 4px 0 16px; background: #fff; border-bottom: 1px solid #ccc; color: rgba(0, 0, 0, .54); }
+.busca-barra input { flex: 1; min-width: 0; height: 40px; border: 0; outline: 0; background: none; font: 16px "Open Sans", sans-serif; color: #212121; }
+.fecha-busca { width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.busca-res { list-style: none; max-width: 800px; margin: 0 auto; padding: 8px 0 40px; }
+.busca-res a { display: block; padding: 12px 16px; border-bottom: 1px solid #eee; color: #212121; text-decoration: none; }
+.busca-res a:hover { background: #f4f5f7; }
+.busca-res small { display: block; margin-bottom: 2px; font-size: 12px; color: #5f6b7a; }
+.busca-res .nada { padding: 16px; color: #6a6a6a; }
+.busca-barra input::-webkit-search-cancel-button { display: none; }

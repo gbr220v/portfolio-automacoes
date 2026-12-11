@@ -1,0 +1,13 @@
+{
+  "1001|AZUL": { "site": 230, "black": null, "nome": "MASCULINO: 1001 AZUL", "natal": null, "obs": null },
+  "1001|TERRA": { "site": 290, "black": null, "nome": "MASCULINO: 1001 - Terra", "natal": 230, "obs": null },
+  "1002|MOSTARDA": { "site": 300, "black": null, "nome": "MASCULINO: 1002 - Mostarda", "natal": 150, "obs": "so site" },
+  "1003|PRETO": { "site": 400, "black": null, "nome": "FEMININO: 1003 - Preto", "natal": null, "obs": null },
+  "1003|CARAMELO": { "site": 400, "black": null, "nome": "FEMININO: 1003 - Caramelo", "natal": null, "obs": null },
+  "1004|BRANCO": { "site": 350, "black": null, "nome": "MASCULINO: 1004 BRANCO", "natal": 175, "obs": null },
+  "1004|OFFWHITE": { "site": 350, "black": null, "nome": "MASCULINO: 1004 - Off-White", "natal": 290, "obs": null },
+  "1005|AZULMARINHO": { "site": 340, "black": null, "nome": "MASCULINO: 1005 - Azul Marinho", "natal": null, "obs": null },
+  "1006|CAFE": { "site": 350, "black": null, "nome": "MASCULINO: 1006 - Café", "natal": null, "obs": null },
+  "1006|PRETO": { "site": 350, "black": null, "nome": "MASCULINO: 1006 - Preto", "natal": null, "obs": null },
+  "1010|VERDEMUSGO": { "site": 260, "black": null, "nome": "MASCULINO: 1010 VERDE MUSGO", "natal": 200, "obs": null }
+}

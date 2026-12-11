@@ -1,0 +1,23 @@
+[Unit]
+Description=Precificacao: painel web (so em 127.0.0.1:8787; um proxy reverso publica em HTTPS)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=robo
+WorkingDirectory=/opt/robos/precificacao
+Environment=HOME=/home/robo
+Environment=TZ=America/Sao_Paulo
+Environment=PATH=/home/robo/.bun/bin:/usr/local/bin:/usr/bin:/bin
+Environment=HOST=127.0.0.1
+Environment=PORTA=8787
+Environment=HTTPS=1
+ExecStart=/home/robo/.bun/bin/bun servidor.ts
+Restart=always
+RestartSec=5
+StandardOutput=append:/opt/robos/precificacao-painel.txt
+StandardError=append:/opt/robos/precificacao-painel.txt
+
+[Install]
+WantedBy=multi-user.target

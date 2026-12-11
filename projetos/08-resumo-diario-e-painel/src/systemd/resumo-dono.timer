@@ -1,0 +1,10 @@
+[Unit]
+Description=Resumo do dono, todo dia 7h30 (pedido do dono, 24/11/2026: "de manha no meu telegram")
+
+[Timer]
+OnCalendar=*-*-* 07:30:00 America/Sao_Paulo
+Persistent=true
+Unit=resumo-dono.service
+
+[Install]
+WantedBy=timers.target

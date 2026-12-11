@@ -1,0 +1,15 @@
+[Unit]
+Description=Virada de preco do mes (dia 1o): ML, TikTok, Shopee e Amazon na regra do mes, com e-mail no fim
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=robo
+WorkingDirectory=/opt/robos/win/Desktop/local1/meta
+Environment=HOME=/home/robo
+Environment=PATH=/home/robo/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/robo/.bun/bin/bun virada_precos.ts
+StandardOutput=truncate:/opt/robos/win/virada-precos-ultima.txt
+StandardError=inherit
+TimeoutStartSec=4h

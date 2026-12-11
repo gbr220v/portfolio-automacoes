@@ -1,0 +1,10 @@
+[Unit]
+Description=Renova o token do TikTok Shop de todas as contas, todo dia 9h (veio do notebook em 04/12/2026)
+
+[Timer]
+OnCalendar=*-*-* 09:00:00 America/Sao_Paulo
+Persistent=true
+Unit=tiktok-token.service
+
+[Install]
+WantedBy=timers.target

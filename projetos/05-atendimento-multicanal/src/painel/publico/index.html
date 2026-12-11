@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#00a884">
+<title>Conversas</title>
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" href="/icone.svg">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="lado">
+    <header class="lado-topo">
+      <div class="marca"><img src="/icone.svg" alt="" width="32" height="32"><span>Conversas</span></div>
+      <a class="sair" href="/sair">Sair</a>
+    </header>
+    <div class="busca"><input id="busca" type="search" placeholder="Buscar cliente, venda ou mensagem" autocomplete="off"></div>
+    <nav class="filtros" id="filtros" aria-label="Filtros">
+      <button data-filtro="todas" class="ativo">Todas</button>
+      <button data-filtro="esperando">Esperando <b id="n-esperando">0</b></button>
+      <button data-filtro="ML">Mercado Livre</button>
+      <button data-filtro="SP">Shopee</button>
+      <button data-filtro="MG">Magalu</button>
+    </nav>
+    <div id="avisos"></div>
+    <ul class="conversas" id="conversas" aria-label="Conversas"></ul>
+  </aside>
+
+  <main class="chat" id="chat">
+    <div class="vazio" id="vazio">
+      <img src="/icone.svg" alt="" width="72" height="72">
+      <h2>Conversas dos clientes</h2>
+      <p>Mercado Livre (A e B), Shopee (A, B e C) e Magalu (A e C) num lugar só.<br>Escolha uma conversa ao lado.</p>
+    </div>
+    <header class="chat-topo" id="chat-topo" hidden>
+      <button class="voltar" id="voltar" aria-label="Voltar para a lista">‹</button>
+      <div class="avatar" id="chat-avatar"></div>
+      <div class="chat-quem">
+        <div class="chat-nome" id="chat-nome"></div>
+        <div class="chat-sub" id="chat-sub"></div>
+      </div>
+    </header>
+    <div class="contexto" id="contexto" hidden></div>
+    <div class="mensagens" id="mensagens" hidden></div>
+    <footer class="responder" id="responder" hidden>
+      <div class="respondendo" id="respondendo" hidden></div>
+      <div class="bloqueio" id="bloqueio" hidden></div>
+      <div class="caixa" id="caixa">
+        <textarea id="texto" rows="1" placeholder="Escreva a resposta"></textarea>
+        <button id="enviar" class="enviar" aria-label="Enviar">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
+        </button>
+      </div>
+      <div class="rodape-caixa"><span id="erro-envio" class="erro-envio"></span><span id="contador" class="contador"></span></div>
+    </footer>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

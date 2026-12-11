@@ -1,0 +1,16 @@
+[Unit]
+Description=Robo de devolucoes: preenche a aba DEVOLUCAO TROCAS e gera o fechamento quinzenal de trocas, todo dia 10h (veio do notebook em 04/12/2026)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=robo
+WorkingDirectory=/opt/robos/win/Desktop/local1/devolucoes
+Environment=HOME=/home/robo
+Environment=TZ=America/Sao_Paulo
+Environment=PATH=/home/robo/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/sh -c '/home/robo/.bun/bin/bun robo.ts --gravar; a=$?; /home/robo/.bun/bin/bun fechamento.ts; b=$?; [ $a -eq 0 ] && [ $b -eq 0 ]'
+StandardOutput=truncate:/opt/robos/win/devolucoes-ultima.txt
+StandardError=append:/opt/robos/win/devolucoes-erros.txt
+TimeoutStartSec=90min

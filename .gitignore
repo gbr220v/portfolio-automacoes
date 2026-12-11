@@ -1,0 +1,20 @@
+# credenciais e dados nunca entram
+.env
+.env.*
+.secrets
+credenciais/
+*.pem
+*.key
+*.pfx
+dados/
+*.db
+*.sqlite
+*.xlsx
+*.xlsm
+*.csv
+!**/*.exemplo.*
+
+# dependências e saídas
+node_modules/
+dist/
+*.log

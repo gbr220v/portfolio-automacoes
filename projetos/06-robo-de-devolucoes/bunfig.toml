@@ -1,0 +1,3 @@
+[test]
+# os testes não chamam a SoftUp, mas softup.ts lê as chaves ao carregar: o preparo aponta para uma chave fictícia
+preload = ["./src/teste-ambiente.ts"]

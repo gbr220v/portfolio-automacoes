@@ -1,0 +1,10 @@
+[Unit]
+Description=Vigia do chat a cada 1 minuto (pedido de 10/11/2026: SLA do chat da Shopee e do ML)
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=5s
+Unit=sla-chat.service
+
+[Install]
+WantedBy=timers.target

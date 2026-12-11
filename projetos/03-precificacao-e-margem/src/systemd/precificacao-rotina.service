@@ -1,0 +1,16 @@
+[Unit]
+Description=Precificacao: recoleta 40 dias de vendas de todos os canais (taxa real), custos da planilha e ADS do ML
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=robo
+WorkingDirectory=/opt/robos/precificacao
+Environment=HOME=/home/robo
+Environment=TZ=America/Sao_Paulo
+Environment=PATH=/home/robo/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/robo/.bun/bin/bun rotina.ts --email
+StandardOutput=truncate:/opt/robos/precificacao-rotina-ultima.txt
+StandardError=append:/opt/robos/precificacao-rotina-erros.txt
+TimeoutStartSec=60min

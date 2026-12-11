@@ -1,0 +1,38 @@
+{
+  "_leia": [
+    "EXEMPLO com valores inventados. Em produção o arquivo é regras.json, com os preços reais, e fica fora do portfólio.",
+    "Ordem da regra: 1) linha da planilha de estoque com Preço Site: no período de Natal o preço de Natal da linha (menos as 'só site'), senão o Preço Site;",
+    "2) sem linha na planilha: os preços fixos daqui (por referência, por fornecedor, chinelos); 3) fora de linha ou sem preço: fica na lista, nada é aplicado.",
+    "Para mudar um preço fixo, mude SÓ este arquivo e rode `bun test`. 'canais' vazio = vale em todos; [\"ML\"] = só no Mercado Livre; [\"OUTROS\"] = todos menos o ML.",
+    "O Preço Site e o preço de Natal vêm da planilha de estoque (precos.json), não daqui."
+  ],
+  "valeDesde": "2026-12-01",
+  "natal": { "de": "2026-12-01", "ate": "2027-01-01" },
+  "foraDeLinha": ["1999"],
+  "soUmaCorContinua": [
+    { "ref": "1003", "cores": ["PTO", "PRETO"], "nota": "1003: só o Preto continua; as outras cores estão fora de linha" }
+  ],
+  "palmilhaPeloTitulo": { "preco": 20, "canais": ["OUTROS"], "nota": "anúncio com título começando em 'palmilha'. No ML a palmilha vai pela referência PALMILHA" },
+  "fixoPorReferencia": [
+    { "ref": "1010", "preco": 250, "nota": "cores sem linha na planilha; as cores com linha seguem a planilha" },
+    { "ref": "2001-FX", "preco": 200, "nota": "Fornecedor X: preço fixo do fornecedor" },
+    { "ref": "PALMILHA", "preco": 19, "canais": ["ML"], "nota": "palmilha no Mercado Livre" },
+    { "ref": "2002", "preco": 50, "canais": ["OUTROS"], "nota": "não vai para o ML: o preço só vale nos outros canais" }
+  ],
+  "chinelos": [
+    { "refComeca": "CH", "preco": 150, "origem": "chinelos CH: preço fixo" },
+    { "refRegex": "^S\\d+$", "preco": 150, "origem": "linha S: preço fixo" }
+  ],
+  "fixoPorCor": [
+    { "cor": "1004|BCO", "preco": 300, "nota": "só vale enquanto a cor não tiver Preço Site na planilha" }
+  ],
+  "fixoPorLinha": [
+    { "linha": "1001|TERRA", "preco": 230, "nota": "preço fixo de uma linha por um período (lido por outros scripts)" }
+  ],
+  "fixoPorAnuncioML": [
+    { "id": "MLB0000000000", "preco": 350, "nota": "anúncio do ML com preço próprio" }
+  ],
+  "linhasDoSku": ["MAS", "FEM", "UNI", "FX", "FXW"],
+  "cores": { "PTO": "PRETO", "BCO": "BRANCO", "MAR": "MARINHO", "MOST": "MOSTARDA" },
+  "corPorReferencia": { "1001|MAR": "AZUL", "1004|OFF": "OFFWHITE", "1005|MARINHO": "AZULMARINHO", "1010|MUSGO": "VERDEMUSGO" }
+}

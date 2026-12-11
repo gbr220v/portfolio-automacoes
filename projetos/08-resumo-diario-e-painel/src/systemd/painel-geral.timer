@@ -1,0 +1,10 @@
+[Unit]
+Description=Painel Geral: todo dia 7h40 (depois do resumo do dono, 7h30, e da precificacao, 6h15)
+
+[Timer]
+OnCalendar=*-*-* 07:40:00 America/Sao_Paulo
+Persistent=true
+Unit=painel-geral.service
+
+[Install]
+WantedBy=timers.target

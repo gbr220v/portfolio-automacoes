@@ -1,0 +1,11 @@
+[Unit]
+Description=Aviso de pedido pago sem nota fiscal, todo dia 8h10 e 14h10 (pedido do dono, 04/12/2026)
+
+[Timer]
+OnCalendar=*-*-* 08:10:00 America/Sao_Paulo
+OnCalendar=*-*-* 14:10:00 America/Sao_Paulo
+Persistent=false
+Unit=sem-nota.service
+
+[Install]
+WantedBy=timers.target

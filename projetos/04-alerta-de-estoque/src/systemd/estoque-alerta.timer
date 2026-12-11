@@ -1,0 +1,11 @@
+[Unit]
+Description=Robo de estoque de hora em hora, das 8h as 22h, e resumo do dia as 16h40 (desde 25/11/2026; antes 8h, 13h e 18h)
+
+[Timer]
+OnCalendar=*-*-* 08..22:00:00 America/Sao_Paulo
+OnCalendar=*-*-* 16:40:00 America/Sao_Paulo
+Persistent=true
+Unit=estoque-alerta.service
+
+[Install]
+WantedBy=timers.target
