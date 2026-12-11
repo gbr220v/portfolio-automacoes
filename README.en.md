@@ -10,6 +10,12 @@
 > identifiers, addresses and figures were replaced. It shows how the problems were solved; it does not run without the
 > original credentials and infrastructure.
 
+## About me
+
+I work where e-commerce operations meet technology. I sit down with the team to find what is repetitive or
+error-prone and turn it into bots that run on their own: marketplace integration, pricing, stock, customer service and
+reports. This repository brings together what I built in 2026 for an operation with 24 stores across 8 marketplaces.
+
 ## By the numbers
 
 | | |

@@ -10,6 +10,12 @@
 > fornecedores, identificadores de conta, endereços e valores. Ele mostra como as coisas foram resolvidas. Não roda
 > sem as credenciais e a infraestrutura originais.
 
+## Sobre mim
+
+Trabalho na ponta entre a operação de e-commerce e a tecnologia. Levanto com a equipe o que é repetitivo ou propenso
+a erro e transformo isso em robôs que rodam sozinhos: integração com marketplaces, preço, estoque, atendimento e
+relatórios. Este repositório reúne o que construí em 2026 numa operação com 24 lojas em 8 marketplaces.
+
 ## Em números
 
 | | |
